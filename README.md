@@ -1,0 +1,1 @@
+# Autoclicker-macOS-27
